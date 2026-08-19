@@ -1,0 +1,17 @@
+{
+	"name": "radar-server",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Composites an OSM basemap with live RainViewer radar tiles into a PNG/GIF for any lat/lon, so the World Today webOS app can show real animated radar outside the US (NWS-only coverage otherwise).",
+	"main": "server.js",
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"gifenc": "^1.0.3",
+		"sharp": "^0.33.5"
+	}
+}
