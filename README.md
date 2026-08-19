@@ -1,5 +1,12 @@
 # webosradar
 
+> **Status:** this approach was ported to PHP/GD and submitted as a PR against
+> [webOSArchive/maps-proxy](https://github.com/webOSArchive/maps-proxy/pull/1),
+> to reuse that proxy's existing OSM tile fetching/caching and hosting rather
+> than standing up a second always-on Node service. This repo is kept as
+> reference (and a fallback if that PR doesn't land) — the Node code here
+> still works standalone, it's just not the current deployment plan.
+
 Composites a live weather radar overlay onto a real map basemap and serves it
 as a flat image, for any lat/lon on Earth. Built to give a legacy webOS app
 ("World Today", a revived USA TODAY app for the HP TouchPad) real animated
